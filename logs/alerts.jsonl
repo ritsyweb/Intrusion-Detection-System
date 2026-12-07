@@ -1,0 +1,4 @@
+{"detection_method": "RULE", "attack_type": "High Packet Rate", "source_ip": "104.18.156.37", "packets": 128, "window_seconds": 5, "severity": "HIGH", "confidence": null, "timestamp": "2026-08-28 21:42:24"}
+{"detection_method": "RULE", "attack_type": "High Packet Rate", "source_ip": "192.168.1.4", "packets": 101, "window_seconds": 5, "severity": "HIGH", "timestamp": "2026-08-28 21:46:53"}
+{"detection_method": "RULE", "attack_type": "High Packet Rate", "source_ip": "104.18.32.47", "packets": 101, "window_seconds": 5, "severity": "HIGH", "timestamp": "2026-08-28 21:47:09"}
+{"detection_method": "RULE", "attack_type": "High Packet Rate", "source_ip": "104.18.157.37", "packets": 101, "window_seconds": 5, "severity": "HIGH", "timestamp": "2026-08-28 22:43:10"}

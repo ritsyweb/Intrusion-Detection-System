@@ -1,0 +1,4 @@
+[2026-08-28 21:42:24] RULE ALERT | Type=High Packet Rate | Source=104.18.156.37 | Packets=128 | Window=5s | Severity=HIGH
+RULE ALERT | Type=High Packet Rate | Source=192.168.1.4 | Packets=101 | Window=5s | Severity=HIGH
+RULE ALERT | Type=High Packet Rate | Source=104.18.32.47 | Packets=101 | Window=5s | Severity=HIGH
+RULE ALERT | Type=High Packet Rate | Source=104.18.157.37 | Packets=101 | Window=5s | Severity=HIGH
